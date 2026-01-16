@@ -1,0 +1,152 @@
+<!Doctype html>
+<html lang="fr"> 
+<head>
+    <title>Biographie</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"  href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div id="Bio">
+           <h2>Biographie</h2> 
+        </div>
+        <div id="nav">
+            <ul>
+                <li><a href="index.html">A-propos</a></li>
+                <li><a href="#bi">Bio...</a></li>
+                <li><a href="#foot">Contact</a></li>
+            </ul>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" hidden/>
+
+        <label for="menu-toggle" id="lb">
+            <img src="RWD-tern.jpg" width="20px" height="20px">
+        </label>
+
+    </header>
+
+<center>
+
+    <div id="cont0">
+
+        
+        <div id="photo">
+            <img src="photo3.jpg" id="img1">
+        </div>
+        
+
+        <div id="prop">
+            <p>
+                      <center><h4>A propos : MUTUNDU FATAKI Chris </h4></center>
+                Je suis un étudiant a l'ESI , diplomé en latin philo,<br> 
+                je me suis inscrit en genie logiciel.<br>
+            </p>
+        </div>
+
+    </div>
+
+    <h1 id="bi">Biographie</h1>
+
+     <div id="cont0">
+
+        
+        <div id="photo1">
+            <img src="photo1.jpg" id="img"  width="100%" height="100%">
+        </div>
+        
+
+        <div id="prop1">
+            <p id="p1">
+                      <center><h2>AGE :  5 jours </h2></center>
+                      Ne les 26/12/2007 , dans la province haut katanga aux cliniques Universitaires<br>
+                      Nom du père: SANGWA FATAKI<br>
+                      Nom de la Mère : ZAINA LUZINGA<br>   
+            </p>
+        </div>
+
+    </div>
+
+     <div id="cont0">
+
+        
+         <div id="photo1">
+            <img src="photo2.jpg" id="img"  width="100%" height="100%">
+        </div>
+        
+
+        <div id="prop1">
+            <p>
+                      <center><h2> AGE : 4 ans </h2></center>
+                A l'école maternelle le bourgeon , au quartier belair <br>
+                <br>Dégrés 3 ieme Maternelle.
+            </p>
+        </div>
+
+    </div>
+
+     <div id="cont0">
+
+        
+       <div id="photo1">
+            <img src="photo3.jpg" id="img"  width="100%" height="100%">
+        </div>
+        
+
+        <div id="prop1">
+            <p>
+                      <center><h2>AGE : 18 ans </h2></center>
+                      
+           A l'Université de lubumbashi <br> 
+           dans la province du haut katanga <br>
+           faculte école superieur des ingenieurs industrielle<br>
+           Dégrés : Pré/Esi
+             <br>         
+            </p>
+        </div>
+
+    </div>
+    
+
+    <footer id="foot">
+        
+        <center><h1>Contact</h1>
+        <div id="cont2">
+            <a href="mailto : fatakichris88@gmail.com"><img src="email.png" width="150px" height="150px"></a>
+            <a href="https://wa.me/243901525923"><img src="hat2.png" width="200px" height="200px"></a>
+        </div>
+               © Copyright 2025 fatakichris88@gmail.com
+        </center>
+    </footer>
+</center>
+
+<script>
+
+let menuVisible = document.getElementById("lb");
+
+let ul = document.querySelector("ul");
+
+window.addEventListener("load",()=>{
+
+
+   if(window.innerWidth < 800){
+
+    menuVisible.addEventListener("click",()=>{
+
+        ul.style.display = "block";
+
+        ul.addEventListener("click",()=>{
+
+            ul.style.display = "none";
+
+        });
+
+    });
+   }
+
+});
+
+</script>
+</body>
+</html>
